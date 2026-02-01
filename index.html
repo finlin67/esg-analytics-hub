@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Impact Metrics Dashboard</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Noto+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary-green": "#4ade80",
+                        "primary-teal": "#0d9488",
+                        "midnight": "#0a0c10",
+                        "charcoal-dark": "#12151c",
+                        "glass-border": "rgba(255, 255, 255, 0.08)",
+                        "glass-bg": "rgba(23, 27, 36, 0.6)",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "sans": ["Noto Sans", "sans-serif"]
+                    },
+                },
+            },
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer components {
+            .glass-panel {
+                @apply bg-glass-bg backdrop-blur-xl border border-glass-border;
+            }
+            .brand-gradient {
+                @apply bg-gradient-to-r from-green-400 to-teal-600;
+            }
+            .text-emerald-tint {
+                @apply text-emerald-500;
+            }
+            .roi-gauge-gradient {
+                background: conic-gradient(from 180deg at 50% 100%, #4ade80 0deg, #10b981 90deg, #0d9488 180deg);
+                mask: radial-gradient(farthest-side, transparent 70%, white 71%);
+                -webkit-mask: radial-gradient(farthest-side, transparent 70%, white 71%);
+            }
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "framer-motion": "https://esm.sh/framer-motion@^12.29.2",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-midnight font-display text-white transition-colors duration-300 antialiased overflow-x-hidden">
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
